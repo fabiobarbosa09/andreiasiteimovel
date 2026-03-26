@@ -1,0 +1,15 @@
+.glass-panel,
+.install-banner,
+.bottom-nav {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.progressive-blur,
+.progressive-blur::before,
+.progressive-blur::after,
+.progressive-blur > span {
+  display: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}

@@ -1,0 +1,34 @@
+<svg width="640" height="760" viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="760" fill="url(#sky)"/>
+  <circle cx="490" cy="112" r="58" fill="#F3DFB9" fill-opacity="0.42"/>
+  <path d="M0 584C69 520 144 488 225 488C324 488 396 542 471 542C535 542 591 512 640 466V760H0V584Z" fill="url(#ground)"/>
+  <rect x="155" y="160" width="328" height="360" rx="18" fill="url(#tower)" stroke="rgba(255,255,255,0.2)"/>
+  <rect x="188" y="194" width="260" height="294" rx="10" fill="#0E1D33"/>
+  <g opacity="0.92">
+    <rect x="214" y="220" width="44" height="70" rx="6" fill="#F3DFB9"/>
+    <rect x="280" y="220" width="44" height="70" rx="6" fill="#8DC0FF"/>
+    <rect x="346" y="220" width="44" height="70" rx="6" fill="#F3DFB9"/>
+    <rect x="214" y="316" width="44" height="70" rx="6" fill="#8DC0FF"/>
+    <rect x="280" y="316" width="44" height="70" rx="6" fill="#F3DFB9"/>
+    <rect x="346" y="316" width="44" height="70" rx="6" fill="#8DC0FF"/>
+    <rect x="214" y="412" width="44" height="42" rx="6" fill="#F3DFB9"/>
+    <rect x="280" y="412" width="44" height="42" rx="6" fill="#8DC0FF"/>
+    <rect x="346" y="412" width="44" height="42" rx="6" fill="#F3DFB9"/>
+  </g>
+  <rect x="284" y="486" width="70" height="90" rx="10" fill="#102845"/>
+  <defs>
+    <linearGradient id="sky" x1="46" y1="42" x2="612" y2="718" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102F54"/>
+      <stop offset="0.55" stop-color="#0B1930"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="86" y1="484" x2="610" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#132339"/>
+      <stop offset="1" stop-color="#09111F"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="170" y1="180" x2="474" y2="514" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D426D"/>
+      <stop offset="1" stop-color="#0E2038"/>
+    </linearGradient>
+  </defs>
+</svg>

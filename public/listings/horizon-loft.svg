@@ -1,0 +1,27 @@
+<svg width="640" height="760" viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="760" fill="url(#bg)"/>
+  <path d="M0 610C82 558 166 520 260 520C336 520 420 556 502 556C552 556 598 542 640 514V760H0V610Z" fill="#0C1628"/>
+  <rect x="210" y="120" width="220" height="446" rx="24" fill="url(#tower)"/>
+  <rect x="246" y="158" width="148" height="372" rx="14" fill="#0B1628"/>
+  <g opacity="0.95">
+    <rect x="272" y="188" width="34" height="84" rx="6" fill="#8DC0FF"/>
+    <rect x="334" y="188" width="34" height="84" rx="6" fill="#F3DFB9"/>
+    <rect x="272" y="296" width="34" height="84" rx="6" fill="#F3DFB9"/>
+    <rect x="334" y="296" width="34" height="84" rx="6" fill="#8DC0FF"/>
+    <rect x="272" y="404" width="34" height="84" rx="6" fill="#8DC0FF"/>
+    <rect x="334" y="404" width="34" height="84" rx="6" fill="#F3DFB9"/>
+  </g>
+  <rect x="200" y="566" width="240" height="22" rx="11" fill="#101E33"/>
+  <circle cx="504" cy="136" r="44" fill="#DBBF8B" fill-opacity="0.28"/>
+  <defs>
+    <linearGradient id="bg" x1="58" y1="36" x2="604" y2="718" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#173865"/>
+      <stop offset="0.55" stop-color="#0B1930"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="tower" x1="226" y1="132" x2="418" y2="564" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#335E95"/>
+      <stop offset="1" stop-color="#10203A"/>
+    </linearGradient>
+  </defs>
+</svg>

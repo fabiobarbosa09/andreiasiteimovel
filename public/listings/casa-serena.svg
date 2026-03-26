@@ -1,0 +1,25 @@
+<svg width="640" height="760" viewBox="0 0 640 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="760" fill="url(#bg)"/>
+  <path d="M0 548C106 502 188 488 246 488C338 488 392 530 470 530C536 530 588 508 640 462V760H0V548Z" fill="#0D1626"/>
+  <rect x="102" y="350" width="438" height="186" rx="18" fill="#132338"/>
+  <path d="M144 362L302 228C314 218 332 218 344 228L500 362V536H144V362Z" fill="url(#house)"/>
+  <rect x="278" y="414" width="84" height="122" rx="10" fill="#122B46"/>
+  <rect x="182" y="398" width="62" height="64" rx="8" fill="#F3DFB9"/>
+  <rect x="394" y="398" width="62" height="64" rx="8" fill="#F3DFB9"/>
+  <rect x="182" y="476" width="62" height="40" rx="8" fill="#8DC0FF"/>
+  <rect x="394" y="476" width="62" height="40" rx="8" fill="#8DC0FF"/>
+  <rect x="84" y="516" width="472" height="26" rx="12" fill="#09111F"/>
+  <circle cx="124" cy="120" r="54" fill="#DBBF8B" fill-opacity="0.2"/>
+  <defs>
+    <linearGradient id="bg" x1="36" y1="40" x2="596" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A3656"/>
+      <stop offset="0.55" stop-color="#102035"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="house" x1="192" y1="250" x2="472" y2="536" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B58E62"/>
+      <stop offset="0.45" stop-color="#7A654C"/>
+      <stop offset="1" stop-color="#2B3242"/>
+    </linearGradient>
+  </defs>
+</svg>
