@@ -60,7 +60,7 @@ export const properties: Property[] = [
     parkingSpots: 2,
     area: 142,
     status: "Ativo",
-    cover: "/listings/alto-da-vista.svg",
+    cover: "/listings/alto-da-vista-photo.jpg",
     summary:
       "Apartamento com composicao elegante, varanda ampla e leitura de luz natural muito forte no fim da tarde.",
     visitsCount: 14,
@@ -95,7 +95,7 @@ export const properties: Property[] = [
     parkingSpots: 3,
     area: 286,
     status: "Ativo",
-    cover: "/listings/casa-serena.svg",
+    cover: "/listings/casa-serena-photo.jpg",
     summary:
       "Casa de linguagem contemporanea com quintal intimista, hall vertical e acabamento quente em madeira e pedra.",
     visitsCount: 9,
@@ -130,7 +130,7 @@ export const properties: Property[] = [
     parkingSpots: 1,
     area: 68,
     status: "Pendente",
-    cover: "/listings/horizon-loft.svg",
+    cover: "/listings/horizon-loft-photo.jpg",
     summary:
       "Loft com leitura cosmopolita e potencial forte para publico investidor ou moradia de alto padrao para solteiros.",
     visitsCount: 7,
